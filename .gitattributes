@@ -1,0 +1,5 @@
+/tests_tmp export-ignore
+/tests export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/.phpunit.result.cache export-ignore

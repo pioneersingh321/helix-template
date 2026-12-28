@@ -1,0 +1,27 @@
+{
+    "name": "helix/template",
+    "description": "A premium, multi-engine compiled template framework for CodeIgniter 4",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Helix\\Template\\": "src/"
+        },
+        "files": [
+            "src/Helpers/template_helper.php"
+        ]
+    },
+    "require": {
+        "php": "^8.1 || ^8.2 || ^8.3 || ^8.4",
+        "codeigniter4/framework": "^4.0"
+    },
+    "archive": {
+        "exclude": [
+            "/tests_tmp",
+            "/tests",
+            "/.gitattributes",
+            "/.gitignore",
+            "/.phpunit.result.cache"
+        ]
+    }
+}

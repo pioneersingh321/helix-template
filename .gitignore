@@ -1,0 +1,5 @@
+/vendor/
+/.phpunit.result.cache
+/tests_tmp/
+.DS_Store
+Thumbs.db
